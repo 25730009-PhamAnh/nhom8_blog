@@ -51,11 +51,20 @@ Khi xong phần nền: admin đăng nhập, viết và đăng được bài; ng�
 
 - Nav bar có tên hoặc logo của blog và link về trang chủ.
 - Vùng nội dung ở giữa, footer ở dưới.
-- Chừa sẵn chỗ cho ô tìm kiếm, menu danh mục và khung quảng cáo. Các tính năng tương ứng sẽ lấp vào những chỗ này.
+- Không chừa chỗ trống cho tính năng chưa làm (ô tìm kiếm, khung quảng cáo…). Tính năng nào làm xong thì thêm vào khung giao diện lúc đó.
 
 ### Khung trang quản trị
 
 - Trang quản trị có menu riêng. Mỗi tính năng độc lập có phần quản lý thì thêm một mục vào menu này.
+- quản lý bài viết
+- quản lý danh mục
+
+### Danh mục
+
+- Admin thêm, sửa, xoá danh mục.
+- Không xoá được danh mục còn bài. Muốn xoá thì chuyển các bài đó sang danh mục khác trước *(đề xuất)*.
+- Mỗi bài thuộc một danh mục, chọn trong form viết bài.
+- Nav bar có menu danh mục. Bấm vào một danh mục thì ra trang liệt kê bài của danh mục đó.
 
 ---
 
@@ -70,12 +79,6 @@ Mọi tính năng ở đây đều cần có phần nền trước.
 - Trang hồ sơ: sửa thông tin, bio, đổi avatar, đổi mật khẩu.
 - Admin xem danh sách thành viên, khoá tài khoản (tài khoản bị khoá không đăng nhập được) và xoá tài khoản.
 - **Nên làm đầu tiên** trong các tính năng độc lập, vì Bình luận và Theo dõi phải chờ tính năng này.
-
-### Danh mục
-
-- Admin thêm, sửa, xoá danh mục.
-- Mỗi bài thuộc một danh mục, chọn trong form viết bài.
-- Nav bar có menu danh mục. Bấm vào một danh mục thì ra trang liệt kê bài của danh mục đó.
 
 ### Thẻ
 
@@ -168,14 +171,16 @@ Mọi tính năng ở đây đều cần có phần nền trước.
 
 ## Tính năng nào phải chờ tính năng nào
 
-| Tính năng | Phải chờ | Thêm được khi đã có (không bắt buộc chờ) |
-|---|---|---|
-| Bình luận | Tài khoản người đọc | |
-| Theo dõi và nhận thông báo | Tài khoản người đọc | |
-| Tìm kiếm theo ý nghĩa | Tìm kiếm | |
-| Tìm kiếm | | Danh mục, Thẻ (bộ lọc); Lượt xem (sắp xếp) |
-| Bài đề xuất | | Danh mục, Thẻ |
-| Báo cáo | | Lượt xem, Tài khoản người đọc, Donate, Quảng cáo |
+
+| Tính năng                  | Phải chờ            | Thêm được khi đã có (không bắt buộc chờ)         |
+| -------------------------- | ------------------- | ------------------------------------------------ |
+| Bình luận                  | Tài khoản người đọc |                                                  |
+| Theo dõi và nhận thông báo | Tài khoản người đọc |                                                  |
+| Tìm kiếm theo ý nghĩa      | Tìm kiếm            |                                                  |
+| Tìm kiếm                   |                     | Danh mục, Thẻ (bộ lọc); Lượt xem (sắp xếp)       |
+| Bài đề xuất                |                     | Danh mục, Thẻ                                    |
+| Báo cáo                    |                     | Lượt xem, Tài khoản người đọc, Donate, Quảng cáo |
+
 
 Các tính năng còn lại chỉ cần có phần nền.
 
