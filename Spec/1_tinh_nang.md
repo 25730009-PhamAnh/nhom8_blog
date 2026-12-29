@@ -16,6 +16,7 @@
 - **Khách**: chưa đăng nhập. Xem bài, tìm kiếm, like, đăng ký tài khoản.
 - **Thành viên**: đã đăng nhập. Làm được mọi việc của khách, cộng thêm bình luận, trả lời bình luận, theo dõi để nhận thông báo, quản lý hồ sơ.
 - **Admin**: chính là tác giả, người duy nhất viết bài. Làm được mọi việc của thành viên, cộng thêm toàn bộ phần quản trị.
+  - Có thể có nhiều admin. Mỗi bài ghi lại admin đã tạo, không hiện cho người đọc.
 
 ---
 
